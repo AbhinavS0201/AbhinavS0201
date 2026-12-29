@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="52" viewBox="0 0 140 52">
+ <defs>
+ <linearGradient id="base" x2="1" y2="0.4"><stop stop-color="#080f1c"/><stop offset="1" stop-color="#0b1426"/></linearGradient>
+ <linearGradient id="ray" x2="1" y2="0.8"><stop stop-color="#78ffda"/><stop offset=".51" stop-color="#fafcff"/><stop offset="1" stop-color="#2e7dff"/></linearGradient>
+ <radialGradient id="shine"><stop stop-color="#78ffda" stop-opacity=".42"/><stop offset="1" stop-color="#2e7dff" stop-opacity="0"/></radialGradient>
+ <radialGradient id="glint"><stop stop-color="white"/><stop offset=".14" stop-color="#78ffda" stop-opacity=".92"/><stop offset="1" stop-color="#78ffda" stop-opacity="0"/></radialGradient>
+ <pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#91ddff" opacity=".21"/></pattern>
+ <clipPath id="box"><rect width="140" height="52" rx="22"/></clipPath>
+ <style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Consolas,monospace}@media(prefers-reduced-motion:no-preference){.pulse{animation:breathe 4s ease-in-out infinite alternate}.flow{animation:spin 18s linear infinite}}@keyframes breathe{from{opacity:.55}to{opacity:1}}@keyframes spin{to{stroke-dashoffset:-720}}</style></defs>
+ <g clip-path="url(#box)"><rect width="100%" height="100%" fill="url(#base)"/><rect width="100%" height="100%" fill="url(#dots)"/><rect x="1" y="1" width="138" height="50" rx="16" fill="#101d2f" stroke="#31455b"/><path d="M16 18H39V35H16Z M16 18L27.5 27 39 18" stroke="#7af8d5" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round" /><text x="51" y="33" fill="#f8fafc" font-size="19" font-weight="600" letter-spacing="0" class="">Email</text><path d="M113 31l10 -10m-9 0h9v9" stroke="#8ae9de" stroke-width="1.7" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g></svg>
